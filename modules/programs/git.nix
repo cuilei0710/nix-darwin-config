@@ -10,6 +10,7 @@
       core = {
         autocrlf = "input";
         quotepath = false;
+        fsmonitor = false;
       };
 
       # Name new repositories' first branch main.
