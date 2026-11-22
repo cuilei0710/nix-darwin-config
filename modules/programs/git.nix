@@ -1,8 +1,8 @@
-{ deviceName, pkgs, ... }:
+{ deviceName, ... }:
 
 {
   # Install git-annex for managing large files.
-  home.packages = [ pkgs.git-annex ];
+  # home.packages = [ pkgs.git-annex ];
 
   programs.git = {
     # Manage Git and its user configuration through Home Manager.
@@ -33,12 +33,12 @@
       index.threads = 2;
 
       # Manage large files with git-annex using manual synchronization.
-      annex = {
-        largefiles = "largerthan=10mb";
-        autocommit = false;
-        synccontent = false;
-        jobs = 1;
-      };
+      # annex = {
+      #   largefiles = "largerthan=10mb";
+      #   autocommit = false;
+      #   synccontent = false;
+      #   jobs = 1;
+      # };
     };
   };
 }
