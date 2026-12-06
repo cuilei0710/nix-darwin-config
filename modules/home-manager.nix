@@ -5,6 +5,7 @@
     # Use the same package set and profile as the system configuration.
     useGlobalPkgs = true;
     useUserPackages = true;
+    backupFileExtension = "bak";
 
     # Pass flake inputs to user modules that need them.
     extraSpecialArgs = { inherit inputs; };
