@@ -2,7 +2,7 @@
 
 {
   # Install git-annex for managing large files.
-  home.packages = [ pkgs.git-annex ];
+  home.packages = [ pkgs.unstable.git-annex ];
 
   programs.git = {
     # Manage Git and its user configuration through Home Manager.

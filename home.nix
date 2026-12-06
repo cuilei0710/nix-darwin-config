@@ -18,7 +18,7 @@
     unstable.mole-cleaner
   ];
 
-  # Keep this at the Home Manager release used for the initial setup.
+  # Initially configured at 26.05; explicitly moved to 26.11.
   # Changing it can alter compatibility defaults; it does not upgrade packages.
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 }
