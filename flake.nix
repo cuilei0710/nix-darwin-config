@@ -32,7 +32,6 @@
         ./modules/defaults/finder.nix
         ./modules/defaults/login-window.nix
         ./modules/defaults/text-input.nix
-        ./modules/defaults/window-manager.nix
       ];
     in
     {
