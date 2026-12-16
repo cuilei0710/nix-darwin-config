@@ -21,7 +21,7 @@
       commonModules = [
         ./modules/system
         ./modules/defaults
-        ./modules/home-manager
+        ./home-manager.nix
       ];
     in
     {
