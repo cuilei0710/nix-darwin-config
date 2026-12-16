@@ -22,8 +22,8 @@
   };
 
   nix = {
-    # Use Lix as the Nix implementation.
-    package = pkgs.lixPackageSets.stable.lix;
+    # Use the Lix 2.96 series; the pinned stable alias still selects 2.95.
+    package = pkgs.lixPackageSets.lix_2_96.lix;
 
     # Enable the CLI features required by this flake configuration.
     settings.experimental-features = [
