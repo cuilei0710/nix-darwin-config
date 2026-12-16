@@ -9,30 +9,19 @@
     home-manager.url = "github:nix-community/home-manager/release-26.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
-    # Use unstable only for packages explicitly selected in home.nix.
+    # Use unstable only for packages explicitly selected in Home Manager.
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
   };
 
   outputs =
-    inputs@{
-      nix-darwin,
-      home-manager,
-      ...
-    }:
+    inputs@{ nix-darwin, ... }:
 
     let
       # Apply the same system and user configuration to both Macs.
       commonModules = [
-        ./configuration.nix
-
-        home-manager.darwinModules.home-manager
-        ./modules/home-manager.nix
-
-        ./modules/defaults/desktop-services.nix
-        ./modules/defaults/dock.nix
-        ./modules/defaults/finder.nix
-        ./modules/defaults/login-window.nix
-        ./modules/defaults/text-input.nix
+        ./modules/system
+        ./modules/defaults
+        ./modules/home-manager
       ];
     in
     {

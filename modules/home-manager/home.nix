@@ -3,9 +3,9 @@
 {
   # Load the user programs managed by Home Manager.
   imports = [
-    ./modules/programs/git.nix
-    ./modules/programs/vim.nix
-    ./modules/programs/zsh.nix
+    ./programs/git.nix
+    ./programs/vim.nix
+    ./programs/zsh.nix
   ];
 
   # Install these tools in the user's profile on both Macs.

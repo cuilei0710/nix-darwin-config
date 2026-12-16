@@ -1,6 +1,8 @@
 { inputs, ... }:
 
 {
+  imports = [ inputs.home-manager.darwinModules.home-manager ];
+
   home-manager = {
     # Use the same package set and profile as the system configuration.
     useGlobalPkgs = true;
@@ -11,6 +13,6 @@
     extraSpecialArgs = { inherit inputs; };
 
     # Load the configuration for the primary user.
-    users.leo = ../home.nix;
+    users.leo = ./home.nix;
   };
 }
