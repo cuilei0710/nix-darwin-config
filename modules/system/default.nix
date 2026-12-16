@@ -13,7 +13,7 @@
   # Record the source revision in the resulting system when available.
   system.configurationRevision = inputs.self.rev or inputs.self.dirtyRev or null;
 
-  # Keep this at the version used when the hosts were first configured.
-  # Changing it can alter compatibility defaults; it does not upgrade packages.
-  system.stateVersion = 6;
+  # Explicitly migrated from 6 to 7 after checking the compatibility defaults.
+  # This is not a package version and should not track release updates.
+  system.stateVersion = 7;
 }
