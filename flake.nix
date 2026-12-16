@@ -28,6 +28,7 @@
         home-manager.darwinModules.home-manager
         ./modules/home-manager.nix
 
+        ./modules/defaults/desktop-services.nix
         ./modules/defaults/dock.nix
         ./modules/defaults/finder.nix
         ./modules/defaults/login-window.nix
