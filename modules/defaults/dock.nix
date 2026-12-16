@@ -10,9 +10,5 @@
 
     # Do not add recently used applications to the Dock.
     show-recents = false;
-
-    # Keep the Mission Control and App Exposé trackpad gestures available.
-    showAppExposeGestureEnabled = true;
-    showMissionControlGestureEnabled = true;
   };
 }
