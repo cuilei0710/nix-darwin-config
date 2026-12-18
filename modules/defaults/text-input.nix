@@ -11,7 +11,8 @@
     NSAutomaticSpellingCorrectionEnabled = false;
   };
 
-  # Automatic correction and continuous spell checking are separate settings.
-  # Disable the latter in apps that honor this macOS preference.
-  system.defaults.CustomUserPreferences."NSGlobalDomain".NSAllowContinuousSpellChecking = false;
+  system.defaults.CustomUserPreferences.NSGlobalDomain = {
+    # Disable continuous spell checking separately from automatic correction.
+    NSAllowContinuousSpellChecking = false;
+  };
 }
