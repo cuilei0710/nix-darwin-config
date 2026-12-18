@@ -36,9 +36,8 @@ if [[ "$action" == build ]]; then
   exec "$rebuild" build --no-update-lock-file --flake "$flake"
 fi
 
-printf 'Build and activate %s from %s.\n' "$host" "$PWD"
-printf 'Type %s to confirm, or press Enter to cancel: ' "$host"
-if ! IFS= read -r confirmation || [[ "$confirmation" != "$host" ]]; then
+printf 'Build and activate %s from %s? [y/N] ' "$host" "$PWD"
+if ! IFS= read -r confirmation || [[ "$confirmation" != [yY] ]]; then
   printf 'Cancelled. No configuration was activated.\n'
   exit 0
 fi
