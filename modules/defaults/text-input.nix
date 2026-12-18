@@ -2,7 +2,7 @@
 
 {
   system.defaults.NSGlobalDomain = {
-    # Keep typed text unchanged by automatic substitutions and corrections.
+    # Prevent automatic capitalization, substitutions, predictions, and corrections.
     NSAutomaticCapitalizationEnabled = false;
     NSAutomaticDashSubstitutionEnabled = false;
     NSAutomaticInlinePredictionEnabled = false;
@@ -12,7 +12,7 @@
   };
 
   system.defaults.CustomUserPreferences.NSGlobalDomain = {
-    # Disable continuous spell checking separately from automatic correction.
+    # Disable spelling marks as you type in apps that honor this preference.
     NSAllowContinuousSpellChecking = false;
   };
 }
