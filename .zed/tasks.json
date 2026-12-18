@@ -1,0 +1,45 @@
+[
+  {
+    "label": "Nix: Update flake.lock",
+    "command": "nix",
+    "args": ["flake", "update"],
+    "hide": "on_success"
+  },
+  {
+    "label": "nix-darwin: Build this Mac without activating",
+    "command": "/bin/bash",
+    "args": ["$ZED_WORKTREE_ROOT/.zed/darwin-task.sh", "build"]
+  },
+  {
+    "label": "nix-darwin: Build and activate this Mac (confirmation required)",
+    "command": "/bin/bash",
+    "args": ["$ZED_WORKTREE_ROOT/.zed/darwin-task.sh", "switch"]
+  },
+  {
+    "label": "nix-darwin: List system generations",
+    "command": "sudo",
+    "args": ["/run/current-system/sw/bin/darwin-rebuild", "--list-generations"]
+  },
+  {
+    "label": "nix-darwin: Delete all old generations (removes rollback points)",
+    "command": "sudo",
+    "args": [
+      "/run/current-system/sw/bin/nix-env",
+      "--profile",
+      "/nix/var/nix/profiles/system",
+      "--delete-generations",
+      "old"
+    ]
+  },
+  {
+    "label": "Nix: Garbage-collect unreferenced store paths",
+    "command": "sudo",
+    "args": ["/run/current-system/sw/bin/nix", "store", "gc"]
+  },
+  {
+    "label": "Nix: Deduplicate identical store files",
+    "command": "sudo",
+    "args": ["/run/current-system/sw/bin/nix", "store", "optimise"],
+    "hide": "on_success"
+  }
+]

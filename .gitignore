@@ -3,7 +3,9 @@ result
 result-*
 
 # Editor directories and files
-.zed
+.zed/*
+!.zed/darwin-task.sh
+!.zed/tasks.json
 .DS_Store
 Thumbs.db
 *.suo
