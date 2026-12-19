@@ -6,5 +6,6 @@
     ./login-window.nix
     ./recent-items.nix
     ./text-input.nix
+    ./window-restoration.nix
   ];
 }
