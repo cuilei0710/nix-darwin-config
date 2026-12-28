@@ -5,6 +5,7 @@
   imports = [
     ./modules/home-manager/programs/git.nix
     ./modules/home-manager/programs/vim.nix
+    ./modules/home-manager/programs/zed.nix
     ./modules/home-manager/programs/zsh.nix
   ];
 
@@ -14,7 +15,8 @@
     nixd
     nixfmt
 
-    # Select this package from unstable; the others use the stable release.
+    # Use unstable for these packages; the others use the stable release.
+    unstable.bun
     unstable.mole-cleaner
   ];
 
